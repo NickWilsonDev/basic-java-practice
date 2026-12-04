@@ -25,6 +25,10 @@ public class LambdaStudentRegistry {
 
         // simplified version of above
         students.forEach( name -> System.out.println(name));
+
+        // even more simplified version of above
+        // with method inference
+        students.forEach(System.out::println);
     }
 
 }
